@@ -14,6 +14,9 @@
 
 ### 📌 À propos
 
+Gin is like tech — it’s all about the right tonic.
+Chasing slightly delusional ideas with people you'd actually grab a drink with.
+
 - 🎓 **Formation :** Étudiant en ingénierie informatique / computer science à **Epitech Lille**
 - 📍 **Localisation :** Lille, France
 - 💻 **Centres d'intérêt :** Développement logiciel, programmation système, nouvelles technologies
